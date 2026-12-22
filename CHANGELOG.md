@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.14.2 — 2026-12-22
+
+### Added
+
+- A benchmark you can run from this repository: `dotnet run -c Release --project benchmarks/Featureflip.Client.Benchmarks`. It times in-process flag evaluation on five flags, from a plain boolean to one gated on prerequisites, and prints the median and p99 for each. Results are at https://featureflip.io/docs/sdks/benchmarks/. The library itself has no functional changes.
+
 ## 2.14.1 — 2026-11-16
 
 ### Security
